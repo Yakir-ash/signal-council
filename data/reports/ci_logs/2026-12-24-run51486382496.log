@@ -1,0 +1,121 @@
+run: 51486382496 outcome: cancelled 2026-12-24T03:23:27Z
+$BF.B: possibly delisted; no timezone found
+$BRK.B: possibly delisted; no timezone found
+
+2 Failed downloads:
+['BF.B', 'BRK.B']: possibly delisted; no timezone found
+2026-12-24 01:54:07,962 INFO sigcouncil.run: fetch_prices_primary: ok 513277 rows / 520 tickers
+2026-12-24 01:55:08,193 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 01:56:09,398 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 01:57:11,629 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 01:57:15,629 WARNING sigcouncil.stooq: A failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 01:58:15,860 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 01:59:17,108 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:00:19,318 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:00:23,318 WARNING sigcouncil.stooq: AAPL failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:01:23,545 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:02:24,788 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:03:26,996 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:03:30,996 WARNING sigcouncil.stooq: ABBV failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:04:31,248 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:05:32,470 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:06:34,532 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:06:38,532 WARNING sigcouncil.stooq: ABNB failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:07:38,754 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:08:39,963 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:09:42,194 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:09:46,194 WARNING sigcouncil.stooq: ABT failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:10:46,444 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:11:47,675 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:12:49,907 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:12:53,907 WARNING sigcouncil.stooq: ACGL failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:13:54,128 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:14:55,361 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:15:57,588 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:16:01,588 WARNING sigcouncil.stooq: ACN failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:17:01,808 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:18:03,060 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:19:05,295 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:19:09,295 WARNING sigcouncil.stooq: ADBE failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:20:09,526 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:21:10,757 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:22:12,982 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:22:16,982 WARNING sigcouncil.stooq: ADI failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:23:17,215 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:24:18,446 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:25:20,655 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:25:24,655 WARNING sigcouncil.stooq: ADM failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:26:24,862 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:27:26,113 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:28:28,344 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:28:32,344 WARNING sigcouncil.stooq: ADP failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:29:32,576 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:30:33,814 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:31:36,018 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:31:40,019 WARNING sigcouncil.stooq: ADSK failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:32:40,249 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:33:41,479 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:34:43,730 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:34:47,730 WARNING sigcouncil.stooq: AEE failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:35:47,958 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:36:49,209 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:37:51,446 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:37:55,446 WARNING sigcouncil.stooq: AEP failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:38:55,648 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:39:56,880 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:40:59,092 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:41:03,092 WARNING sigcouncil.stooq: AES failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:42:03,310 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:43:04,546 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:44:06,609 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:44:10,609 WARNING sigcouncil.stooq: AFL failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:45:10,838 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:46:12,073 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:47:14,323 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:47:18,323 WARNING sigcouncil.stooq: AIG failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:48:18,566 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:49:19,839 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:50:22,068 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:50:26,068 WARNING sigcouncil.stooq: AIZ failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:51:26,345 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:52:27,542 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:53:29,766 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:53:33,766 WARNING sigcouncil.stooq: AJG failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:54:34,023 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:55:35,254 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:56:37,518 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:56:41,519 WARNING sigcouncil.stooq: AKAM failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 02:57:41,750 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 02:58:42,991 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 02:59:45,214 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 02:59:49,214 WARNING sigcouncil.stooq: ALB failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:00:49,447 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:01:50,677 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:02:52,879 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:02:56,880 WARNING sigcouncil.stooq: ALGN failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:03:57,091 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:04:58,333 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:06:00,548 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:06:04,548 WARNING sigcouncil.stooq: ALL failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:07:04,801 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:08:06,006 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:09:08,237 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:09:12,238 WARNING sigcouncil.stooq: ALLE failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:10:12,469 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:11:13,723 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:12:15,952 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:12:19,952 WARNING sigcouncil.stooq: AMAT failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:13:20,182 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:14:21,435 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:15:23,630 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:15:27,630 WARNING sigcouncil.stooq: AMCR failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:16:27,860 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:17:29,084 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:18:31,286 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:18:35,286 WARNING sigcouncil.stooq: AMD failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:19:35,515 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+2026-12-24 03:20:36,745 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 2.0s
+2026-12-24 03:21:38,980 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 4.0s
+2026-12-24 03:21:42,980 WARNING sigcouncil.stooq: AME failed: GET https://stooq.com/q/d/l/ failed after 3 attempts
+2026-12-24 03:22:43,194 WARNING sigcouncil.http: GET https://stooq.com/q/d/l/ failed (ConnectTimeout), retry in 1.0s
+{"ts": "2026-12-24T01:54:07Z", "run_id": "20261224T015347-9d9fb4", "step": "fetch_prices_primary", "status": "ok", "detail": "513277 rows / 520 tickers"}
